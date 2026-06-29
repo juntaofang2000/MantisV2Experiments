@@ -1,0 +1,69 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+logs/
+log/
+*.log
+nohup.out
+*.out
+*.err
+slurm-*.out
+
+# Experiment outputs
+outputs/
+output/
+results/
+result/
+runs/
+wandb/
+tensorboard/
+lightning_logs/
+
+# Checkpoints / weights
+checkpoints/
+checkpoint/
+checkpoint*/
+ckpts/
+weights/
+pretrained/
+saved_models/
+models/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+
+# Data / cache
+data/
+dataset/
+datasets/
+cache/
+.cache/
+tmp/
+temp/
+
+# Large files
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z

@@ -1,0 +1,1021 @@
+Logger name: results_mantisv2_uea_last_cls_logreg_scaled_serial_bs512_gpu2.log
+MantisV2 model: checkpoints/Mantisv2
+Feature setting: return_transf_layer=-1, output_token=cls_token
+Seeds: [42]
+Suite: uea; datasets: 30
+Loading weights from local directory
+[uea:PenDigits] Start dataset
+[uea:PenDigits] Reading train/test data
+[PenDigits] Loaded data: train=7494, test=3498, classes=10, shape_train=(7494, 2, 512), shape_test=(3498, 2, 512)
+[PenDigits] Extract train features
+[PenDigits] Extract train: channel 1/2
+[PenDigits] Extract train: channel 2/2
+[PenDigits] Train features done: shape=(7494, 512), ms=6853.02
+[PenDigits] Extract test features
+[PenDigits] Extract test: channel 1/2
+[PenDigits] Extract test: channel 2/2
+[PenDigits] Test features done: shape=(3498, 512), ms=913.02
+[PenDigits] Fit classifier=logreg_scaled, seed=42
+[PenDigits] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9694110920526015, "classifier": "logreg_scaled", "classifier_fit_ms": 22879.832828998566, "classifier_predict_ms": 44.55824851989746, "dataset": "PenDigits", "encoder_test_ms": 913.0155639648438, "encoder_train_ms": 6853.02055311203, "end_to_end_ms": 30690.427194595337, "feature_dim": 512, "n_classes": 10, "n_test": 3498, "n_train": 7494, "seed": 42, "suite": "uea"}
+[PenDigits] logreg_scaled - Test Mean: 0.9694, Range: 0.0000, Accs: [0.9694110920526015]
+[uea:SelfRegulationSCP1] Start dataset
+[uea:SelfRegulationSCP1] Reading train/test data
+[SelfRegulationSCP1] Loaded data: train=268, test=293, classes=2, shape_train=(268, 6, 512), shape_test=(293, 6, 512)
+[SelfRegulationSCP1] Extract train features
+[SelfRegulationSCP1] Extract train: channel 1/6
+[SelfRegulationSCP1] Extract train: channel 6/6
+[SelfRegulationSCP1] Train features done: shape=(268, 1536), ms=313.69
+[SelfRegulationSCP1] Extract test features
+[SelfRegulationSCP1] Extract test: channel 1/6
+[SelfRegulationSCP1] Extract test: channel 6/6
+[SelfRegulationSCP1] Test features done: shape=(293, 1536), ms=315.13
+[SelfRegulationSCP1] Fit classifier=logreg_scaled, seed=42
+[SelfRegulationSCP1] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.7918088737201365, "classifier": "logreg_scaled", "classifier_fit_ms": 270.83263969421387, "classifier_predict_ms": 5.593372821807861, "dataset": "SelfRegulationSCP1", "encoder_test_ms": 315.13451194763184, "encoder_train_ms": 313.68987226486206, "end_to_end_ms": 905.2503967285156, "feature_dim": 1536, "n_classes": 2, "n_test": 293, "n_train": 268, "seed": 42, "suite": "uea"}
+[SelfRegulationSCP1] logreg_scaled - Test Mean: 0.7918, Range: 0.0000, Accs: [0.7918088737201365]
+[uea:UWaveGestureLibrary] Start dataset
+[uea:UWaveGestureLibrary] Reading train/test data
+[UWaveGestureLibrary] Loaded data: train=120, test=320, classes=8, shape_train=(120, 3, 512), shape_test=(320, 3, 512)
+[UWaveGestureLibrary] Extract train features
+[UWaveGestureLibrary] Extract train: channel 1/3
+[UWaveGestureLibrary] Extract train: channel 3/3
+[UWaveGestureLibrary] Train features done: shape=(120, 768), ms=121.78
+[UWaveGestureLibrary] Extract test features
+[UWaveGestureLibrary] Extract test: channel 1/3
+[UWaveGestureLibrary] Extract test: channel 3/3
+[UWaveGestureLibrary] Test features done: shape=(320, 768), ms=176.67
+[UWaveGestureLibrary] Fit classifier=logreg_scaled, seed=42
+[UWaveGestureLibrary] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.79375, "classifier": "logreg_scaled", "classifier_fit_ms": 96.4666600227356, "classifier_predict_ms": 6.204660892486572, "dataset": "UWaveGestureLibrary", "encoder_test_ms": 176.67385721206665, "encoder_train_ms": 121.78257179260254, "end_to_end_ms": 401.12774991989136, "feature_dim": 768, "n_classes": 8, "n_test": 320, "n_train": 120, "seed": 42, "suite": "uea"}
+[UWaveGestureLibrary] logreg_scaled - Test Mean: 0.7937, Range: 0.0000, Accs: [0.79375]
+[uea:BasicMotions] Start dataset
+[uea:BasicMotions] Reading train/test data
+[BasicMotions] Loaded data: train=40, test=40, classes=4, shape_train=(40, 6, 512), shape_test=(40, 6, 512)
+[BasicMotions] Extract train features
+[BasicMotions] Extract train: channel 1/6
+[BasicMotions] Extract train: channel 6/6
+[BasicMotions] Train features done: shape=(40, 1536), ms=220.56
+[BasicMotions] Extract test features
+[BasicMotions] Extract test: channel 1/6
+[BasicMotions] Extract test: channel 6/6
+[BasicMotions] Test features done: shape=(40, 1536), ms=205.53
+[BasicMotions] Fit classifier=logreg_scaled, seed=42
+[BasicMotions] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 1.0, "classifier": "logreg_scaled", "classifier_fit_ms": 16.524283409118652, "classifier_predict_ms": 1.3486347198486328, "dataset": "BasicMotions", "encoder_test_ms": 205.52784538269043, "encoder_train_ms": 220.5622091293335, "end_to_end_ms": 443.9629726409912, "feature_dim": 1536, "n_classes": 4, "n_test": 40, "n_train": 40, "seed": 42, "suite": "uea"}
+[BasicMotions] logreg_scaled - Test Mean: 1.0000, Range: 0.0000, Accs: [1.0]
+[uea:ERing] Start dataset
+[uea:ERing] Reading train/test data
+[ERing] Loaded data: train=30, test=270, classes=6, shape_train=(30, 4, 512), shape_test=(270, 4, 512)
+[ERing] Extract train features
+[ERing] Extract train: channel 1/4
+[ERing] Extract train: channel 4/4
+[ERing] Train features done: shape=(30, 1024), ms=153.04
+[ERing] Extract test features
+[ERing] Extract test: channel 1/4
+[ERing] Extract test: channel 4/4
+[ERing] Test features done: shape=(270, 1024), ms=193.34
+[ERing] Fit classifier=logreg_scaled, seed=42
+[ERing] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9703703703703703, "classifier": "logreg_scaled", "classifier_fit_ms": 70.12569093704224, "classifier_predict_ms": 6.32854700088501, "dataset": "ERing", "encoder_test_ms": 193.33969020843506, "encoder_train_ms": 153.04495477676392, "end_to_end_ms": 422.8388829231262, "feature_dim": 1024, "n_classes": 6, "n_test": 270, "n_train": 30, "seed": 42, "suite": "uea"}
+[ERing] logreg_scaled - Test Mean: 0.9704, Range: 0.0000, Accs: [0.9703703703703703]
+[uea:SelfRegulationSCP2] Start dataset
+[uea:SelfRegulationSCP2] Reading train/test data
+[SelfRegulationSCP2] Loaded data: train=200, test=180, classes=2, shape_train=(200, 7, 512), shape_test=(180, 7, 512)
+[SelfRegulationSCP2] Extract train features
+[SelfRegulationSCP2] Extract train: channel 1/7
+[SelfRegulationSCP2] Extract train: channel 7/7
+[SelfRegulationSCP2] Train features done: shape=(200, 1792), ms=416.64
+[SelfRegulationSCP2] Extract test features
+[SelfRegulationSCP2] Extract test: channel 1/7
+[SelfRegulationSCP2] Extract test: channel 7/7
+[SelfRegulationSCP2] Test features done: shape=(180, 1792), ms=308.73
+[SelfRegulationSCP2] Fit classifier=logreg_scaled, seed=42
+[SelfRegulationSCP2] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.5, "classifier": "logreg_scaled", "classifier_fit_ms": 301.4863624572754, "classifier_predict_ms": 4.50123929977417, "dataset": "SelfRegulationSCP2", "encoder_test_ms": 308.7346305847168, "encoder_train_ms": 416.64301443099976, "end_to_end_ms": 1031.365246772766, "feature_dim": 1792, "n_classes": 2, "n_test": 180, "n_train": 200, "seed": 42, "suite": "uea"}
+[SelfRegulationSCP2] logreg_scaled - Test Mean: 0.5000, Range: 0.0000, Accs: [0.5]
+[uea:Heartbeat] Start dataset
+[uea:Heartbeat] Reading train/test data
+[Heartbeat] Loaded data: train=204, test=205, classes=2, shape_train=(204, 61, 512), shape_test=(205, 61, 512)
+[Heartbeat] Extract train features
+[Heartbeat] Extract train: channel 1/61
+[Heartbeat] Extract train: channel 10/61
+[Heartbeat] Extract train: channel 20/61
+[Heartbeat] Extract train: channel 30/61
+[Heartbeat] Extract train: channel 40/61
+[Heartbeat] Extract train: channel 50/61
+[Heartbeat] Extract train: channel 60/61
+[Heartbeat] Extract train: channel 61/61
+[Heartbeat] Train features done: shape=(204, 15616), ms=2859.44
+[Heartbeat] Extract test features
+[Heartbeat] Extract test: channel 1/61
+[Heartbeat] Extract test: channel 10/61
+[Heartbeat] Extract test: channel 20/61
+[Heartbeat] Extract test: channel 30/61
+[Heartbeat] Extract test: channel 40/61
+[Heartbeat] Extract test: channel 50/61
+[Heartbeat] Extract test: channel 60/61
+[Heartbeat] Extract test: channel 61/61
+[Heartbeat] Test features done: shape=(205, 15616), ms=2763.50
+[Heartbeat] Fit classifier=logreg_scaled, seed=42
+[Heartbeat] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.8, "classifier": "logreg_scaled", "classifier_fit_ms": 29204.97629594803, "classifier_predict_ms": 169.12031316757202, "dataset": "Heartbeat", "encoder_test_ms": 2763.4956312179565, "encoder_train_ms": 2859.441689014435, "end_to_end_ms": 34997.03392934799, "feature_dim": 15616, "n_classes": 2, "n_test": 205, "n_train": 204, "seed": 42, "suite": "uea"}
+[Heartbeat] logreg_scaled - Test Mean: 0.8000, Range: 0.0000, Accs: [0.8]
+[uea:Libras] Start dataset
+[uea:Libras] Reading train/test data
+[Libras] Loaded data: train=180, test=180, classes=15, shape_train=(180, 2, 512), shape_test=(180, 2, 512)
+[Libras] Extract train features
+[Libras] Extract train: channel 1/2
+[Libras] Extract train: channel 2/2
+[Libras] Train features done: shape=(180, 512), ms=147.10
+[Libras] Extract test features
+[Libras] Extract test: channel 1/2
+[Libras] Extract test: channel 2/2
+[Libras] Test features done: shape=(180, 512), ms=110.54
+[Libras] Fit classifier=logreg_scaled, seed=42
+[Libras] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9111111111111111, "classifier": "logreg_scaled", "classifier_fit_ms": 212.41174697875977, "classifier_predict_ms": 3.7458696365356445, "dataset": "Libras", "encoder_test_ms": 110.53560209274292, "encoder_train_ms": 147.1010503768921, "end_to_end_ms": 473.7942690849304, "feature_dim": 512, "n_classes": 15, "n_test": 180, "n_train": 180, "seed": 42, "suite": "uea"}
+[Libras] logreg_scaled - Test Mean: 0.9111, Range: 0.0000, Accs: [0.9111111111111111]
+[uea:FingerMovements] Start dataset
+[uea:FingerMovements] Reading train/test data
+[FingerMovements] Loaded data: train=316, test=100, classes=2, shape_train=(316, 28, 512), shape_test=(100, 28, 512)
+[FingerMovements] Extract train features
+[FingerMovements] Extract train: channel 1/28
+[FingerMovements] Extract train: channel 10/28
+[FingerMovements] Extract train: channel 20/28
+[FingerMovements] Extract train: channel 28/28
+[FingerMovements] Train features done: shape=(316, 7168), ms=1911.20
+[FingerMovements] Extract test features
+[FingerMovements] Extract test: channel 1/28
+[FingerMovements] Extract test: channel 10/28
+[FingerMovements] Extract test: channel 20/28
+[FingerMovements] Extract test: channel 28/28
+[FingerMovements] Test features done: shape=(100, 7168), ms=905.86
+[FingerMovements] Fit classifier=logreg_scaled, seed=42
+[FingerMovements] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.62, "classifier": "logreg_scaled", "classifier_fit_ms": 2514.3552265167236, "classifier_predict_ms": 68.71297836303711, "dataset": "FingerMovements", "encoder_test_ms": 905.8569316864014, "encoder_train_ms": 1911.1970171928406, "end_to_end_ms": 5400.122153759003, "feature_dim": 7168, "n_classes": 2, "n_test": 100, "n_train": 316, "seed": 42, "suite": "uea"}
+[FingerMovements] logreg_scaled - Test Mean: 0.6200, Range: 0.0000, Accs: [0.62]
+[uea:EigenWorms] Start dataset
+[uea:EigenWorms] Reading train/test data
+[EigenWorms] Loaded data: train=128, test=131, classes=5, shape_train=(128, 6, 512), shape_test=(131, 6, 512)
+[EigenWorms] Extract train features
+[EigenWorms] Extract train: channel 1/6
+[EigenWorms] Extract train: channel 6/6
+[EigenWorms] Train features done: shape=(128, 1536), ms=294.10
+[EigenWorms] Extract test features
+[EigenWorms] Extract test: channel 1/6
+[EigenWorms] Extract test: channel 6/6
+[EigenWorms] Test features done: shape=(131, 1536), ms=281.46
+[EigenWorms] Fit classifier=logreg_scaled, seed=42
+[EigenWorms] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.8473282442748091, "classifier": "logreg_scaled", "classifier_fit_ms": 401.4657802581787, "classifier_predict_ms": 20.150413990020752, "dataset": "EigenWorms", "encoder_test_ms": 281.4636039733887, "encoder_train_ms": 294.1042642593384, "end_to_end_ms": 997.1840624809265, "feature_dim": 1536, "n_classes": 5, "n_test": 131, "n_train": 128, "seed": 42, "suite": "uea"}
+[EigenWorms] logreg_scaled - Test Mean: 0.8473, Range: 0.0000, Accs: [0.8473282442748091]
+[uea:HandMovementDirection] Start dataset
+[uea:HandMovementDirection] Reading train/test data
+[HandMovementDirection] Loaded data: train=160, test=74, classes=4, shape_train=(160, 10, 512), shape_test=(74, 10, 512)
+[HandMovementDirection] Extract train features
+[HandMovementDirection] Extract train: channel 1/10
+[HandMovementDirection] Extract train: channel 10/10
+[HandMovementDirection] Train features done: shape=(160, 2560), ms=491.24
+[HandMovementDirection] Extract test features
+[HandMovementDirection] Extract test: channel 1/10
+[HandMovementDirection] Extract test: channel 10/10
+[HandMovementDirection] Test features done: shape=(74, 2560), ms=369.38
+[HandMovementDirection] Fit classifier=logreg_scaled, seed=42
+[HandMovementDirection] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.2702702702702703, "classifier": "logreg_scaled", "classifier_fit_ms": 22589.89809370041, "classifier_predict_ms": 63.145371437072754, "dataset": "HandMovementDirection", "encoder_test_ms": 369.3768882751465, "encoder_train_ms": 491.2376790046692, "end_to_end_ms": 23513.658032417297, "feature_dim": 2560, "n_classes": 4, "n_test": 74, "n_train": 160, "seed": 42, "suite": "uea"}
+[HandMovementDirection] logreg_scaled - Test Mean: 0.2703, Range: 0.0000, Accs: [0.2702702702702703]
+[uea:Cricket] Start dataset
+[uea:Cricket] Reading train/test data
+[Cricket] Loaded data: train=108, test=72, classes=12, shape_train=(108, 6, 512), shape_test=(72, 6, 512)
+[Cricket] Extract train features
+[Cricket] Extract train: channel 1/6
+[Cricket] Extract train: channel 6/6
+[Cricket] Train features done: shape=(108, 1536), ms=211.62
+[Cricket] Extract test features
+[Cricket] Extract test: channel 1/6
+[Cricket] Extract test: channel 6/6
+[Cricket] Test features done: shape=(72, 1536), ms=199.39
+[Cricket] Fit classifier=logreg_scaled, seed=42
+[Cricket] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9861111111111112, "classifier": "logreg_scaled", "classifier_fit_ms": 3633.39413022995, "classifier_predict_ms": 12.475144863128662, "dataset": "Cricket", "encoder_test_ms": 199.39260005950928, "encoder_train_ms": 211.6208267211914, "end_to_end_ms": 4056.8827018737793, "feature_dim": 1536, "n_classes": 12, "n_test": 72, "n_train": 108, "seed": 42, "suite": "uea"}
+[Cricket] logreg_scaled - Test Mean: 0.9861, Range: 0.0000, Accs: [0.9861111111111112]
+[uea:MotorImagery] Start dataset
+[uea:MotorImagery] Reading train/test data
+[MotorImagery] Loaded data: train=278, test=100, classes=2, shape_train=(278, 64, 512), shape_test=(100, 64, 512)
+[MotorImagery] Extract train features
+[MotorImagery] Extract train: channel 1/64
+[MotorImagery] Extract train: channel 10/64
+[MotorImagery] Extract train: channel 20/64
+[MotorImagery] Extract train: channel 30/64
+[MotorImagery] Extract train: channel 40/64
+[MotorImagery] Extract train: channel 50/64
+[MotorImagery] Extract train: channel 60/64
+[MotorImagery] Extract train: channel 64/64
+[MotorImagery] Train features done: shape=(278, 16384), ms=3828.86
+[MotorImagery] Extract test features
+[MotorImagery] Extract test: channel 1/64
+[MotorImagery] Extract test: channel 10/64
+[MotorImagery] Extract test: channel 20/64
+[MotorImagery] Extract test: channel 30/64
+[MotorImagery] Extract test: channel 40/64
+[MotorImagery] Extract test: channel 50/64
+[MotorImagery] Extract test: channel 60/64
+[MotorImagery] Extract test: channel 64/64
+[MotorImagery] Test features done: shape=(100, 16384), ms=2165.54
+[MotorImagery] Fit classifier=logreg_scaled, seed=42
+[MotorImagery] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.56, "classifier": "logreg_scaled", "classifier_fit_ms": 43501.98974227905, "classifier_predict_ms": 116.06486701965332, "dataset": "MotorImagery", "encoder_test_ms": 2165.544397354126, "encoder_train_ms": 3828.861029624939, "end_to_end_ms": 49612.46003627777, "feature_dim": 16384, "n_classes": 2, "n_test": 100, "n_train": 278, "seed": 42, "suite": "uea"}
+[MotorImagery] logreg_scaled - Test Mean: 0.5600, Range: 0.0000, Accs: [0.56]
+[uea:Handwriting] Start dataset
+[uea:Handwriting] Reading train/test data
+[Handwriting] Loaded data: train=150, test=850, classes=26, shape_train=(150, 3, 512), shape_test=(850, 3, 512)
+[Handwriting] Extract train features
+[Handwriting] Extract train: channel 1/3
+[Handwriting] Extract train: channel 3/3
+[Handwriting] Train features done: shape=(150, 768), ms=170.09
+[Handwriting] Extract test features
+[Handwriting] Extract test: channel 1/3
+[Handwriting] Extract test: channel 3/3
+[Handwriting] Test features done: shape=(850, 768), ms=399.25
+[Handwriting] Fit classifier=logreg_scaled, seed=42
+[Handwriting] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.36705882352941177, "classifier": "logreg_scaled", "classifier_fit_ms": 15192.66177225113, "classifier_predict_ms": 95.42649364471436, "dataset": "Handwriting", "encoder_test_ms": 399.2466197013855, "encoder_train_ms": 170.09258604049683, "end_to_end_ms": 15857.427471637726, "feature_dim": 768, "n_classes": 26, "n_test": 850, "n_train": 150, "seed": 42, "suite": "uea"}
+[Handwriting] logreg_scaled - Test Mean: 0.3671, Range: 0.0000, Accs: [0.36705882352941177]
+[uea:LSST] Start dataset
+[uea:LSST] Reading train/test data
+[LSST] Loaded data: train=2459, test=2466, classes=14, shape_train=(2459, 6, 512), shape_test=(2466, 6, 512)
+[LSST] Extract train features
+[LSST] Extract train: channel 1/6
+[LSST] Extract train: channel 6/6
+[LSST] Train features done: shape=(2459, 1536), ms=2225.31
+[LSST] Extract test features
+[LSST] Extract test: channel 1/6
+[LSST] Extract test: channel 6/6
+[LSST] Test features done: shape=(2466, 1536), ms=2097.31
+[LSST] Fit classifier=logreg_scaled, seed=42
+[LSST] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.6236820762368208, "classifier": "logreg_scaled", "classifier_fit_ms": 204916.68152999878, "classifier_predict_ms": 155.59730529785156, "dataset": "LSST", "encoder_test_ms": 2097.305688858032, "encoder_train_ms": 2225.31133890152, "end_to_end_ms": 209394.89586305618, "feature_dim": 1536, "n_classes": 14, "n_test": 2466, "n_train": 2459, "seed": 42, "suite": "uea"}
+[LSST] logreg_scaled - Test Mean: 0.6237, Range: 0.0000, Accs: [0.6236820762368208]
+[uea:ArticularyWordRecognition] Start dataset
+[uea:ArticularyWordRecognition] Reading train/test data
+[ArticularyWordRecognition] Loaded data: train=275, test=300, classes=25, shape_train=(275, 9, 512), shape_test=(300, 9, 512)
+[ArticularyWordRecognition] Extract train features
+[ArticularyWordRecognition] Extract train: channel 1/9
+[ArticularyWordRecognition] Extract train: channel 9/9
+[ArticularyWordRecognition] Train features done: shape=(275, 2304), ms=542.94
+[ArticularyWordRecognition] Extract test features
+[ArticularyWordRecognition] Extract test: channel 1/9
+[ArticularyWordRecognition] Extract test: channel 9/9
+[ArticularyWordRecognition] Test features done: shape=(300, 2304), ms=547.94
+[ArticularyWordRecognition] Fit classifier=logreg_scaled, seed=42
+[ArticularyWordRecognition] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9933333333333333, "classifier": "logreg_scaled", "classifier_fit_ms": 3138.5493302345276, "classifier_predict_ms": 204.17353582382202, "dataset": "ArticularyWordRecognition", "encoder_test_ms": 547.9387912750244, "encoder_train_ms": 542.9375820159912, "end_to_end_ms": 4433.599239349365, "feature_dim": 2304, "n_classes": 25, "n_test": 300, "n_train": 275, "seed": 42, "suite": "uea"}
+[ArticularyWordRecognition] logreg_scaled - Test Mean: 0.9933, Range: 0.0000, Accs: [0.9933333333333333]
+[uea:FaceDetection] Start dataset
+[uea:FaceDetection] Reading train/test data
+[FaceDetection] Loaded data: train=5890, test=3524, classes=2, shape_train=(5890, 144, 512), shape_test=(3524, 144, 512)
+[FaceDetection] Extract train features
+[FaceDetection] Extract train: channel 1/144
+[FaceDetection] Extract train: channel 10/144
+[FaceDetection] Extract train: channel 20/144
+[FaceDetection] Extract train: channel 30/144
+[FaceDetection] Extract train: channel 40/144
+[FaceDetection] Extract train: channel 50/144
+[FaceDetection] Extract train: channel 60/144
+[FaceDetection] Extract train: channel 70/144
+[FaceDetection] Extract train: channel 80/144
+[FaceDetection] Extract train: channel 90/144
+[FaceDetection] Extract train: channel 100/144
+[FaceDetection] Extract train: channel 110/144
+[FaceDetection] Extract train: channel 120/144
+[FaceDetection] Extract train: channel 130/144
+[FaceDetection] Extract train: channel 140/144
+[FaceDetection] Extract train: channel 144/144
+[FaceDetection] Train features done: shape=(5890, 36864), ms=106224.09
+[FaceDetection] Extract test features
+[FaceDetection] Extract test: channel 1/144
+[FaceDetection] Extract test: channel 10/144
+[FaceDetection] Extract test: channel 20/144
+[FaceDetection] Extract test: channel 30/144
+[FaceDetection] Extract test: channel 40/144
+[FaceDetection] Extract test: channel 50/144
+[FaceDetection] Extract test: channel 60/144
+[FaceDetection] Extract test: channel 70/144
+[FaceDetection] Extract test: channel 80/144
+[FaceDetection] Extract test: channel 90/144
+[FaceDetection] Extract test: channel 100/144
+[FaceDetection] Extract test: channel 110/144
+[FaceDetection] Extract test: channel 120/144
+[FaceDetection] Extract test: channel 130/144
+[FaceDetection] Extract test: channel 140/144
+[FaceDetection] Extract test: channel 144/144
+[FaceDetection] Test features done: shape=(3524, 36864), ms=67144.44
+[FaceDetection] Fit classifier=logreg_scaled, seed=42
+[FaceDetection] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.5334846765039728, "classifier": "logreg_scaled", "classifier_fit_ms": 32795.38242959976, "classifier_predict_ms": 2272.023548603058, "dataset": "FaceDetection", "encoder_test_ms": 67144.439391613, "encoder_train_ms": 106224.08515882492, "end_to_end_ms": 208435.93052864075, "feature_dim": 36864, "n_classes": 2, "n_test": 3524, "n_train": 5890, "seed": 42, "suite": "uea"}
+[FaceDetection] logreg_scaled - Test Mean: 0.5335, Range: 0.0000, Accs: [0.5334846765039728]
+[uea:SpokenArabicDigits] Start dataset
+[uea:SpokenArabicDigits] Reading train/test data
+[SpokenArabicDigits] Loaded data: train=6599, test=2199, classes=10, shape_train=(6599, 13, 512), shape_test=(2199, 13, 512)
+[SpokenArabicDigits] Extract train features
+[SpokenArabicDigits] Extract train: channel 1/13
+[SpokenArabicDigits] Extract train: channel 10/13
+[SpokenArabicDigits] Extract train: channel 13/13
+[SpokenArabicDigits] Train features done: shape=(6599, 3328), ms=11933.57
+[SpokenArabicDigits] Extract test features
+[SpokenArabicDigits] Extract test: channel 1/13
+[SpokenArabicDigits] Extract test: channel 10/13
+[SpokenArabicDigits] Extract test: channel 13/13
+[SpokenArabicDigits] Test features done: shape=(2199, 3328), ms=4360.26
+[SpokenArabicDigits] Fit classifier=logreg_scaled, seed=42
+[SpokenArabicDigits] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.954524783992724, "classifier": "logreg_scaled", "classifier_fit_ms": 16910.66360616684, "classifier_predict_ms": 201.32370901107788, "dataset": "SpokenArabicDigits", "encoder_test_ms": 4360.260266780853, "encoder_train_ms": 11933.571762561798, "end_to_end_ms": 33405.81934452057, "feature_dim": 3328, "n_classes": 10, "n_test": 2199, "n_train": 6599, "seed": 42, "suite": "uea"}
+[SpokenArabicDigits] logreg_scaled - Test Mean: 0.9545, Range: 0.0000, Accs: [0.954524783992724]
+[uea:PEMS-SF] Start dataset
+[uea:PEMS-SF] Reading train/test data
+[PEMS-SF] Loaded data: train=267, test=173, classes=7, shape_train=(267, 963, 512), shape_test=(173, 963, 512)
+[PEMS-SF] Extract train features
+[PEMS-SF] Extract train: channel 1/963
+[PEMS-SF] Extract train: channel 10/963
+[PEMS-SF] Extract train: channel 20/963
+[PEMS-SF] Extract train: channel 30/963
+[PEMS-SF] Extract train: channel 40/963
+[PEMS-SF] Extract train: channel 50/963
+[PEMS-SF] Extract train: channel 60/963
+[PEMS-SF] Extract train: channel 70/963
+[PEMS-SF] Extract train: channel 80/963
+[PEMS-SF] Extract train: channel 90/963
+[PEMS-SF] Extract train: channel 100/963
+[PEMS-SF] Extract train: channel 110/963
+[PEMS-SF] Extract train: channel 120/963
+[PEMS-SF] Extract train: channel 130/963
+[PEMS-SF] Extract train: channel 140/963
+[PEMS-SF] Extract train: channel 150/963
+[PEMS-SF] Extract train: channel 160/963
+[PEMS-SF] Extract train: channel 170/963
+[PEMS-SF] Extract train: channel 180/963
+[PEMS-SF] Extract train: channel 190/963
+[PEMS-SF] Extract train: channel 200/963
+[PEMS-SF] Extract train: channel 210/963
+[PEMS-SF] Extract train: channel 220/963
+[PEMS-SF] Extract train: channel 230/963
+[PEMS-SF] Extract train: channel 240/963
+[PEMS-SF] Extract train: channel 250/963
+[PEMS-SF] Extract train: channel 260/963
+[PEMS-SF] Extract train: channel 270/963
+[PEMS-SF] Extract train: channel 280/963
+[PEMS-SF] Extract train: channel 290/963
+[PEMS-SF] Extract train: channel 300/963
+[PEMS-SF] Extract train: channel 310/963
+[PEMS-SF] Extract train: channel 320/963
+[PEMS-SF] Extract train: channel 330/963
+[PEMS-SF] Extract train: channel 340/963
+[PEMS-SF] Extract train: channel 350/963
+[PEMS-SF] Extract train: channel 360/963
+[PEMS-SF] Extract train: channel 370/963
+[PEMS-SF] Extract train: channel 380/963
+[PEMS-SF] Extract train: channel 390/963
+[PEMS-SF] Extract train: channel 400/963
+[PEMS-SF] Extract train: channel 410/963
+[PEMS-SF] Extract train: channel 420/963
+[PEMS-SF] Extract train: channel 430/963
+[PEMS-SF] Extract train: channel 440/963
+[PEMS-SF] Extract train: channel 450/963
+[PEMS-SF] Extract train: channel 460/963
+[PEMS-SF] Extract train: channel 470/963
+[PEMS-SF] Extract train: channel 480/963
+[PEMS-SF] Extract train: channel 490/963
+[PEMS-SF] Extract train: channel 500/963
+[PEMS-SF] Extract train: channel 510/963
+[PEMS-SF] Extract train: channel 520/963
+[PEMS-SF] Extract train: channel 530/963
+[PEMS-SF] Extract train: channel 540/963
+[PEMS-SF] Extract train: channel 550/963
+[PEMS-SF] Extract train: channel 560/963
+[PEMS-SF] Extract train: channel 570/963
+[PEMS-SF] Extract train: channel 580/963
+[PEMS-SF] Extract train: channel 590/963
+[PEMS-SF] Extract train: channel 600/963
+[PEMS-SF] Extract train: channel 610/963
+[PEMS-SF] Extract train: channel 620/963
+[PEMS-SF] Extract train: channel 630/963
+[PEMS-SF] Extract train: channel 640/963
+[PEMS-SF] Extract train: channel 650/963
+[PEMS-SF] Extract train: channel 660/963
+[PEMS-SF] Extract train: channel 670/963
+[PEMS-SF] Extract train: channel 680/963
+[PEMS-SF] Extract train: channel 690/963
+[PEMS-SF] Extract train: channel 700/963
+[PEMS-SF] Extract train: channel 710/963
+[PEMS-SF] Extract train: channel 720/963
+[PEMS-SF] Extract train: channel 730/963
+[PEMS-SF] Extract train: channel 740/963
+[PEMS-SF] Extract train: channel 750/963
+[PEMS-SF] Extract train: channel 760/963
+[PEMS-SF] Extract train: channel 770/963
+[PEMS-SF] Extract train: channel 780/963
+[PEMS-SF] Extract train: channel 790/963
+[PEMS-SF] Extract train: channel 800/963
+[PEMS-SF] Extract train: channel 810/963
+[PEMS-SF] Extract train: channel 820/963
+[PEMS-SF] Extract train: channel 830/963
+[PEMS-SF] Extract train: channel 840/963
+[PEMS-SF] Extract train: channel 850/963
+[PEMS-SF] Extract train: channel 860/963
+[PEMS-SF] Extract train: channel 870/963
+[PEMS-SF] Extract train: channel 880/963
+[PEMS-SF] Extract train: channel 890/963
+[PEMS-SF] Extract train: channel 900/963
+[PEMS-SF] Extract train: channel 910/963
+[PEMS-SF] Extract train: channel 920/963
+[PEMS-SF] Extract train: channel 930/963
+[PEMS-SF] Extract train: channel 940/963
+[PEMS-SF] Extract train: channel 950/963
+[PEMS-SF] Extract train: channel 960/963
+[PEMS-SF] Extract train: channel 963/963
+[PEMS-SF] Train features done: shape=(267, 246528), ms=47099.32
+[PEMS-SF] Extract test features
+[PEMS-SF] Extract test: channel 1/963
+[PEMS-SF] Extract test: channel 10/963
+[PEMS-SF] Extract test: channel 20/963
+[PEMS-SF] Extract test: channel 30/963
+[PEMS-SF] Extract test: channel 40/963
+[PEMS-SF] Extract test: channel 50/963
+[PEMS-SF] Extract test: channel 60/963
+[PEMS-SF] Extract test: channel 70/963
+[PEMS-SF] Extract test: channel 80/963
+[PEMS-SF] Extract test: channel 90/963
+[PEMS-SF] Extract test: channel 100/963
+[PEMS-SF] Extract test: channel 110/963
+[PEMS-SF] Extract test: channel 120/963
+[PEMS-SF] Extract test: channel 130/963
+[PEMS-SF] Extract test: channel 140/963
+[PEMS-SF] Extract test: channel 150/963
+[PEMS-SF] Extract test: channel 160/963
+[PEMS-SF] Extract test: channel 170/963
+[PEMS-SF] Extract test: channel 180/963
+[PEMS-SF] Extract test: channel 190/963
+[PEMS-SF] Extract test: channel 200/963
+[PEMS-SF] Extract test: channel 210/963
+[PEMS-SF] Extract test: channel 220/963
+[PEMS-SF] Extract test: channel 230/963
+[PEMS-SF] Extract test: channel 240/963
+[PEMS-SF] Extract test: channel 250/963
+[PEMS-SF] Extract test: channel 260/963
+[PEMS-SF] Extract test: channel 270/963
+[PEMS-SF] Extract test: channel 280/963
+[PEMS-SF] Extract test: channel 290/963
+[PEMS-SF] Extract test: channel 300/963
+[PEMS-SF] Extract test: channel 310/963
+[PEMS-SF] Extract test: channel 320/963
+[PEMS-SF] Extract test: channel 330/963
+[PEMS-SF] Extract test: channel 340/963
+[PEMS-SF] Extract test: channel 350/963
+[PEMS-SF] Extract test: channel 360/963
+[PEMS-SF] Extract test: channel 370/963
+[PEMS-SF] Extract test: channel 380/963
+[PEMS-SF] Extract test: channel 390/963
+[PEMS-SF] Extract test: channel 400/963
+[PEMS-SF] Extract test: channel 410/963
+[PEMS-SF] Extract test: channel 420/963
+[PEMS-SF] Extract test: channel 430/963
+[PEMS-SF] Extract test: channel 440/963
+[PEMS-SF] Extract test: channel 450/963
+[PEMS-SF] Extract test: channel 460/963
+[PEMS-SF] Extract test: channel 470/963
+[PEMS-SF] Extract test: channel 480/963
+[PEMS-SF] Extract test: channel 490/963
+[PEMS-SF] Extract test: channel 500/963
+[PEMS-SF] Extract test: channel 510/963
+[PEMS-SF] Extract test: channel 520/963
+[PEMS-SF] Extract test: channel 530/963
+[PEMS-SF] Extract test: channel 540/963
+[PEMS-SF] Extract test: channel 550/963
+[PEMS-SF] Extract test: channel 560/963
+[PEMS-SF] Extract test: channel 570/963
+[PEMS-SF] Extract test: channel 580/963
+[PEMS-SF] Extract test: channel 590/963
+[PEMS-SF] Extract test: channel 600/963
+[PEMS-SF] Extract test: channel 610/963
+[PEMS-SF] Extract test: channel 620/963
+[PEMS-SF] Extract test: channel 630/963
+[PEMS-SF] Extract test: channel 640/963
+[PEMS-SF] Extract test: channel 650/963
+[PEMS-SF] Extract test: channel 660/963
+[PEMS-SF] Extract test: channel 670/963
+[PEMS-SF] Extract test: channel 680/963
+[PEMS-SF] Extract test: channel 690/963
+[PEMS-SF] Extract test: channel 700/963
+[PEMS-SF] Extract test: channel 710/963
+[PEMS-SF] Extract test: channel 720/963
+[PEMS-SF] Extract test: channel 730/963
+[PEMS-SF] Extract test: channel 740/963
+[PEMS-SF] Extract test: channel 750/963
+[PEMS-SF] Extract test: channel 760/963
+[PEMS-SF] Extract test: channel 770/963
+[PEMS-SF] Extract test: channel 780/963
+[PEMS-SF] Extract test: channel 790/963
+[PEMS-SF] Extract test: channel 800/963
+[PEMS-SF] Extract test: channel 810/963
+[PEMS-SF] Extract test: channel 820/963
+[PEMS-SF] Extract test: channel 830/963
+[PEMS-SF] Extract test: channel 840/963
+[PEMS-SF] Extract test: channel 850/963
+[PEMS-SF] Extract test: channel 860/963
+[PEMS-SF] Extract test: channel 870/963
+[PEMS-SF] Extract test: channel 880/963
+[PEMS-SF] Extract test: channel 890/963
+[PEMS-SF] Extract test: channel 900/963
+[PEMS-SF] Extract test: channel 910/963
+[PEMS-SF] Extract test: channel 920/963
+[PEMS-SF] Extract test: channel 930/963
+[PEMS-SF] Extract test: channel 940/963
+[PEMS-SF] Extract test: channel 950/963
+[PEMS-SF] Extract test: channel 960/963
+[PEMS-SF] Extract test: channel 963/963
+[PEMS-SF] Test features done: shape=(173, 246528), ms=43225.94
+[PEMS-SF] Fit classifier=logreg_scaled, seed=42
+[PEMS-SF] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.8092485549132948, "classifier": "logreg_scaled", "classifier_fit_ms": 16283.073421001434, "classifier_predict_ms": 636.484381198883, "dataset": "PEMS-SF", "encoder_test_ms": 43225.94356012344, "encoder_train_ms": 47099.31780290604, "end_to_end_ms": 107244.8191652298, "feature_dim": 246528, "n_classes": 7, "n_test": 173, "n_train": 267, "seed": 42, "suite": "uea"}
+[PEMS-SF] logreg_scaled - Test Mean: 0.8092, Range: 0.0000, Accs: [0.8092485549132948]
+[uea:CharacterTrajectories] Start dataset
+[uea:CharacterTrajectories] Reading train/test data
+[CharacterTrajectories] Loaded data: train=1422, test=1436, classes=20, shape_train=(1422, 3, 512), shape_test=(1436, 3, 512)
+[CharacterTrajectories] Extract train features
+[CharacterTrajectories] Extract train: channel 1/3
+[CharacterTrajectories] Extract train: channel 3/3
+[CharacterTrajectories] Train features done: shape=(1422, 768), ms=727.12
+[CharacterTrajectories] Extract test features
+[CharacterTrajectories] Extract test: channel 1/3
+[CharacterTrajectories] Extract test: channel 3/3
+[CharacterTrajectories] Test features done: shape=(1436, 768), ms=688.50
+[CharacterTrajectories] Fit classifier=logreg_scaled, seed=42
+[CharacterTrajectories] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9714484679665738, "classifier": "logreg_scaled", "classifier_fit_ms": 15360.210258960724, "classifier_predict_ms": 122.4189190864563, "dataset": "CharacterTrajectories", "encoder_test_ms": 688.4971890449524, "encoder_train_ms": 727.1221294403076, "end_to_end_ms": 16898.24849653244, "feature_dim": 768, "n_classes": 20, "n_test": 1436, "n_train": 1422, "seed": 42, "suite": "uea"}
+[CharacterTrajectories] logreg_scaled - Test Mean: 0.9714, Range: 0.0000, Accs: [0.9714484679665738]
+[uea:DuckDuckGeese] Start dataset
+[uea:DuckDuckGeese] Reading train/test data
+[DuckDuckGeese] Loaded data: train=50, test=50, classes=5, shape_train=(50, 1345, 512), shape_test=(50, 1345, 512)
+[DuckDuckGeese] Extract train features
+[DuckDuckGeese] Extract train: channel 1/1345
+[DuckDuckGeese] Extract train: channel 10/1345
+[DuckDuckGeese] Extract train: channel 20/1345
+[DuckDuckGeese] Extract train: channel 30/1345
+[DuckDuckGeese] Extract train: channel 40/1345
+[DuckDuckGeese] Extract train: channel 50/1345
+[DuckDuckGeese] Extract train: channel 60/1345
+[DuckDuckGeese] Extract train: channel 70/1345
+[DuckDuckGeese] Extract train: channel 80/1345
+[DuckDuckGeese] Extract train: channel 90/1345
+[DuckDuckGeese] Extract train: channel 100/1345
+[DuckDuckGeese] Extract train: channel 110/1345
+[DuckDuckGeese] Extract train: channel 120/1345
+[DuckDuckGeese] Extract train: channel 130/1345
+[DuckDuckGeese] Extract train: channel 140/1345
+[DuckDuckGeese] Extract train: channel 150/1345
+[DuckDuckGeese] Extract train: channel 160/1345
+[DuckDuckGeese] Extract train: channel 170/1345
+[DuckDuckGeese] Extract train: channel 180/1345
+[DuckDuckGeese] Extract train: channel 190/1345
+[DuckDuckGeese] Extract train: channel 200/1345
+[DuckDuckGeese] Extract train: channel 210/1345
+[DuckDuckGeese] Extract train: channel 220/1345
+[DuckDuckGeese] Extract train: channel 230/1345
+[DuckDuckGeese] Extract train: channel 240/1345
+[DuckDuckGeese] Extract train: channel 250/1345
+[DuckDuckGeese] Extract train: channel 260/1345
+[DuckDuckGeese] Extract train: channel 270/1345
+[DuckDuckGeese] Extract train: channel 280/1345
+[DuckDuckGeese] Extract train: channel 290/1345
+[DuckDuckGeese] Extract train: channel 300/1345
+[DuckDuckGeese] Extract train: channel 310/1345
+[DuckDuckGeese] Extract train: channel 320/1345
+[DuckDuckGeese] Extract train: channel 330/1345
+[DuckDuckGeese] Extract train: channel 340/1345
+[DuckDuckGeese] Extract train: channel 350/1345
+[DuckDuckGeese] Extract train: channel 360/1345
+[DuckDuckGeese] Extract train: channel 370/1345
+[DuckDuckGeese] Extract train: channel 380/1345
+[DuckDuckGeese] Extract train: channel 390/1345
+[DuckDuckGeese] Extract train: channel 400/1345
+[DuckDuckGeese] Extract train: channel 410/1345
+[DuckDuckGeese] Extract train: channel 420/1345
+[DuckDuckGeese] Extract train: channel 430/1345
+[DuckDuckGeese] Extract train: channel 440/1345
+[DuckDuckGeese] Extract train: channel 450/1345
+[DuckDuckGeese] Extract train: channel 460/1345
+[DuckDuckGeese] Extract train: channel 470/1345
+[DuckDuckGeese] Extract train: channel 480/1345
+[DuckDuckGeese] Extract train: channel 490/1345
+[DuckDuckGeese] Extract train: channel 500/1345
+[DuckDuckGeese] Extract train: channel 510/1345
+[DuckDuckGeese] Extract train: channel 520/1345
+[DuckDuckGeese] Extract train: channel 530/1345
+[DuckDuckGeese] Extract train: channel 540/1345
+[DuckDuckGeese] Extract train: channel 550/1345
+[DuckDuckGeese] Extract train: channel 560/1345
+[DuckDuckGeese] Extract train: channel 570/1345
+[DuckDuckGeese] Extract train: channel 580/1345
+[DuckDuckGeese] Extract train: channel 590/1345
+[DuckDuckGeese] Extract train: channel 600/1345
+[DuckDuckGeese] Extract train: channel 610/1345
+[DuckDuckGeese] Extract train: channel 620/1345
+[DuckDuckGeese] Extract train: channel 630/1345
+[DuckDuckGeese] Extract train: channel 640/1345
+[DuckDuckGeese] Extract train: channel 650/1345
+[DuckDuckGeese] Extract train: channel 660/1345
+[DuckDuckGeese] Extract train: channel 670/1345
+[DuckDuckGeese] Extract train: channel 680/1345
+[DuckDuckGeese] Extract train: channel 690/1345
+[DuckDuckGeese] Extract train: channel 700/1345
+[DuckDuckGeese] Extract train: channel 710/1345
+[DuckDuckGeese] Extract train: channel 720/1345
+[DuckDuckGeese] Extract train: channel 730/1345
+[DuckDuckGeese] Extract train: channel 740/1345
+[DuckDuckGeese] Extract train: channel 750/1345
+[DuckDuckGeese] Extract train: channel 760/1345
+[DuckDuckGeese] Extract train: channel 770/1345
+[DuckDuckGeese] Extract train: channel 780/1345
+[DuckDuckGeese] Extract train: channel 790/1345
+[DuckDuckGeese] Extract train: channel 800/1345
+[DuckDuckGeese] Extract train: channel 810/1345
+[DuckDuckGeese] Extract train: channel 820/1345
+[DuckDuckGeese] Extract train: channel 830/1345
+[DuckDuckGeese] Extract train: channel 840/1345
+[DuckDuckGeese] Extract train: channel 850/1345
+[DuckDuckGeese] Extract train: channel 860/1345
+[DuckDuckGeese] Extract train: channel 870/1345
+[DuckDuckGeese] Extract train: channel 880/1345
+[DuckDuckGeese] Extract train: channel 890/1345
+[DuckDuckGeese] Extract train: channel 900/1345
+[DuckDuckGeese] Extract train: channel 910/1345
+[DuckDuckGeese] Extract train: channel 920/1345
+[DuckDuckGeese] Extract train: channel 930/1345
+[DuckDuckGeese] Extract train: channel 940/1345
+[DuckDuckGeese] Extract train: channel 950/1345
+[DuckDuckGeese] Extract train: channel 960/1345
+[DuckDuckGeese] Extract train: channel 970/1345
+[DuckDuckGeese] Extract train: channel 980/1345
+[DuckDuckGeese] Extract train: channel 990/1345
+[DuckDuckGeese] Extract train: channel 1000/1345
+[DuckDuckGeese] Extract train: channel 1010/1345
+[DuckDuckGeese] Extract train: channel 1020/1345
+[DuckDuckGeese] Extract train: channel 1030/1345
+[DuckDuckGeese] Extract train: channel 1040/1345
+[DuckDuckGeese] Extract train: channel 1050/1345
+[DuckDuckGeese] Extract train: channel 1060/1345
+[DuckDuckGeese] Extract train: channel 1070/1345
+[DuckDuckGeese] Extract train: channel 1080/1345
+[DuckDuckGeese] Extract train: channel 1090/1345
+[DuckDuckGeese] Extract train: channel 1100/1345
+[DuckDuckGeese] Extract train: channel 1110/1345
+[DuckDuckGeese] Extract train: channel 1120/1345
+[DuckDuckGeese] Extract train: channel 1130/1345
+[DuckDuckGeese] Extract train: channel 1140/1345
+[DuckDuckGeese] Extract train: channel 1150/1345
+[DuckDuckGeese] Extract train: channel 1160/1345
+[DuckDuckGeese] Extract train: channel 1170/1345
+[DuckDuckGeese] Extract train: channel 1180/1345
+[DuckDuckGeese] Extract train: channel 1190/1345
+[DuckDuckGeese] Extract train: channel 1200/1345
+[DuckDuckGeese] Extract train: channel 1210/1345
+[DuckDuckGeese] Extract train: channel 1220/1345
+[DuckDuckGeese] Extract train: channel 1230/1345
+[DuckDuckGeese] Extract train: channel 1240/1345
+[DuckDuckGeese] Extract train: channel 1250/1345
+[DuckDuckGeese] Extract train: channel 1260/1345
+[DuckDuckGeese] Extract train: channel 1270/1345
+[DuckDuckGeese] Extract train: channel 1280/1345
+[DuckDuckGeese] Extract train: channel 1290/1345
+[DuckDuckGeese] Extract train: channel 1300/1345
+[DuckDuckGeese] Extract train: channel 1310/1345
+[DuckDuckGeese] Extract train: channel 1320/1345
+[DuckDuckGeese] Extract train: channel 1330/1345
+[DuckDuckGeese] Extract train: channel 1340/1345
+[DuckDuckGeese] Extract train: channel 1345/1345
+[DuckDuckGeese] Train features done: shape=(50, 344320), ms=41733.25
+[DuckDuckGeese] Extract test features
+[DuckDuckGeese] Extract test: channel 1/1345
+[DuckDuckGeese] Extract test: channel 10/1345
+[DuckDuckGeese] Extract test: channel 20/1345
+[DuckDuckGeese] Extract test: channel 30/1345
+[DuckDuckGeese] Extract test: channel 40/1345
+[DuckDuckGeese] Extract test: channel 50/1345
+[DuckDuckGeese] Extract test: channel 60/1345
+[DuckDuckGeese] Extract test: channel 70/1345
+[DuckDuckGeese] Extract test: channel 80/1345
+[DuckDuckGeese] Extract test: channel 90/1345
+[DuckDuckGeese] Extract test: channel 100/1345
+[DuckDuckGeese] Extract test: channel 110/1345
+[DuckDuckGeese] Extract test: channel 120/1345
+[DuckDuckGeese] Extract test: channel 130/1345
+[DuckDuckGeese] Extract test: channel 140/1345
+[DuckDuckGeese] Extract test: channel 150/1345
+[DuckDuckGeese] Extract test: channel 160/1345
+[DuckDuckGeese] Extract test: channel 170/1345
+[DuckDuckGeese] Extract test: channel 180/1345
+[DuckDuckGeese] Extract test: channel 190/1345
+[DuckDuckGeese] Extract test: channel 200/1345
+[DuckDuckGeese] Extract test: channel 210/1345
+[DuckDuckGeese] Extract test: channel 220/1345
+[DuckDuckGeese] Extract test: channel 230/1345
+[DuckDuckGeese] Extract test: channel 240/1345
+[DuckDuckGeese] Extract test: channel 250/1345
+[DuckDuckGeese] Extract test: channel 260/1345
+[DuckDuckGeese] Extract test: channel 270/1345
+[DuckDuckGeese] Extract test: channel 280/1345
+[DuckDuckGeese] Extract test: channel 290/1345
+[DuckDuckGeese] Extract test: channel 300/1345
+[DuckDuckGeese] Extract test: channel 310/1345
+[DuckDuckGeese] Extract test: channel 320/1345
+[DuckDuckGeese] Extract test: channel 330/1345
+[DuckDuckGeese] Extract test: channel 340/1345
+[DuckDuckGeese] Extract test: channel 350/1345
+[DuckDuckGeese] Extract test: channel 360/1345
+[DuckDuckGeese] Extract test: channel 370/1345
+[DuckDuckGeese] Extract test: channel 380/1345
+[DuckDuckGeese] Extract test: channel 390/1345
+[DuckDuckGeese] Extract test: channel 400/1345
+[DuckDuckGeese] Extract test: channel 410/1345
+[DuckDuckGeese] Extract test: channel 420/1345
+[DuckDuckGeese] Extract test: channel 430/1345
+[DuckDuckGeese] Extract test: channel 440/1345
+[DuckDuckGeese] Extract test: channel 450/1345
+[DuckDuckGeese] Extract test: channel 460/1345
+[DuckDuckGeese] Extract test: channel 470/1345
+[DuckDuckGeese] Extract test: channel 480/1345
+[DuckDuckGeese] Extract test: channel 490/1345
+[DuckDuckGeese] Extract test: channel 500/1345
+[DuckDuckGeese] Extract test: channel 510/1345
+[DuckDuckGeese] Extract test: channel 520/1345
+[DuckDuckGeese] Extract test: channel 530/1345
+[DuckDuckGeese] Extract test: channel 540/1345
+[DuckDuckGeese] Extract test: channel 550/1345
+[DuckDuckGeese] Extract test: channel 560/1345
+[DuckDuckGeese] Extract test: channel 570/1345
+[DuckDuckGeese] Extract test: channel 580/1345
+[DuckDuckGeese] Extract test: channel 590/1345
+[DuckDuckGeese] Extract test: channel 600/1345
+[DuckDuckGeese] Extract test: channel 610/1345
+[DuckDuckGeese] Extract test: channel 620/1345
+[DuckDuckGeese] Extract test: channel 630/1345
+[DuckDuckGeese] Extract test: channel 640/1345
+[DuckDuckGeese] Extract test: channel 650/1345
+[DuckDuckGeese] Extract test: channel 660/1345
+[DuckDuckGeese] Extract test: channel 670/1345
+[DuckDuckGeese] Extract test: channel 680/1345
+[DuckDuckGeese] Extract test: channel 690/1345
+[DuckDuckGeese] Extract test: channel 700/1345
+[DuckDuckGeese] Extract test: channel 710/1345
+[DuckDuckGeese] Extract test: channel 720/1345
+[DuckDuckGeese] Extract test: channel 730/1345
+[DuckDuckGeese] Extract test: channel 740/1345
+[DuckDuckGeese] Extract test: channel 750/1345
+[DuckDuckGeese] Extract test: channel 760/1345
+[DuckDuckGeese] Extract test: channel 770/1345
+[DuckDuckGeese] Extract test: channel 780/1345
+[DuckDuckGeese] Extract test: channel 790/1345
+[DuckDuckGeese] Extract test: channel 800/1345
+[DuckDuckGeese] Extract test: channel 810/1345
+[DuckDuckGeese] Extract test: channel 820/1345
+[DuckDuckGeese] Extract test: channel 830/1345
+[DuckDuckGeese] Extract test: channel 840/1345
+[DuckDuckGeese] Extract test: channel 850/1345
+[DuckDuckGeese] Extract test: channel 860/1345
+[DuckDuckGeese] Extract test: channel 870/1345
+[DuckDuckGeese] Extract test: channel 880/1345
+[DuckDuckGeese] Extract test: channel 890/1345
+[DuckDuckGeese] Extract test: channel 900/1345
+[DuckDuckGeese] Extract test: channel 910/1345
+[DuckDuckGeese] Extract test: channel 920/1345
+[DuckDuckGeese] Extract test: channel 930/1345
+[DuckDuckGeese] Extract test: channel 940/1345
+[DuckDuckGeese] Extract test: channel 950/1345
+[DuckDuckGeese] Extract test: channel 960/1345
+[DuckDuckGeese] Extract test: channel 970/1345
+[DuckDuckGeese] Extract test: channel 980/1345
+[DuckDuckGeese] Extract test: channel 990/1345
+[DuckDuckGeese] Extract test: channel 1000/1345
+[DuckDuckGeese] Extract test: channel 1010/1345
+[DuckDuckGeese] Extract test: channel 1020/1345
+[DuckDuckGeese] Extract test: channel 1030/1345
+[DuckDuckGeese] Extract test: channel 1040/1345
+[DuckDuckGeese] Extract test: channel 1050/1345
+[DuckDuckGeese] Extract test: channel 1060/1345
+[DuckDuckGeese] Extract test: channel 1070/1345
+[DuckDuckGeese] Extract test: channel 1080/1345
+[DuckDuckGeese] Extract test: channel 1090/1345
+[DuckDuckGeese] Extract test: channel 1100/1345
+[DuckDuckGeese] Extract test: channel 1110/1345
+[DuckDuckGeese] Extract test: channel 1120/1345
+[DuckDuckGeese] Extract test: channel 1130/1345
+[DuckDuckGeese] Extract test: channel 1140/1345
+[DuckDuckGeese] Extract test: channel 1150/1345
+[DuckDuckGeese] Extract test: channel 1160/1345
+[DuckDuckGeese] Extract test: channel 1170/1345
+[DuckDuckGeese] Extract test: channel 1180/1345
+[DuckDuckGeese] Extract test: channel 1190/1345
+[DuckDuckGeese] Extract test: channel 1200/1345
+[DuckDuckGeese] Extract test: channel 1210/1345
+[DuckDuckGeese] Extract test: channel 1220/1345
+[DuckDuckGeese] Extract test: channel 1230/1345
+[DuckDuckGeese] Extract test: channel 1240/1345
+[DuckDuckGeese] Extract test: channel 1250/1345
+[DuckDuckGeese] Extract test: channel 1260/1345
+[DuckDuckGeese] Extract test: channel 1270/1345
+[DuckDuckGeese] Extract test: channel 1280/1345
+[DuckDuckGeese] Extract test: channel 1290/1345
+[DuckDuckGeese] Extract test: channel 1300/1345
+[DuckDuckGeese] Extract test: channel 1310/1345
+[DuckDuckGeese] Extract test: channel 1320/1345
+[DuckDuckGeese] Extract test: channel 1330/1345
+[DuckDuckGeese] Extract test: channel 1340/1345
+[DuckDuckGeese] Extract test: channel 1345/1345
+[DuckDuckGeese] Test features done: shape=(50, 344320), ms=43407.64
+[DuckDuckGeese] Fit classifier=logreg_scaled, seed=42
+[DuckDuckGeese] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.48, "classifier": "logreg_scaled", "classifier_fit_ms": 7361.269616127014, "classifier_predict_ms": 257.87428617477417, "dataset": "DuckDuckGeese", "encoder_test_ms": 43407.63849878311, "encoder_train_ms": 41733.25159406662, "end_to_end_ms": 92760.03399515152, "feature_dim": 344320, "n_classes": 5, "n_test": 50, "n_train": 50, "seed": 42, "suite": "uea"}
+[DuckDuckGeese] logreg_scaled - Test Mean: 0.4800, Range: 0.0000, Accs: [0.48]
+[uea:JapaneseVowels] Start dataset
+[uea:JapaneseVowels] Reading train/test data
+[JapaneseVowels] Loaded data: train=270, test=370, classes=9, shape_train=(270, 12, 512), shape_test=(370, 12, 512)
+[JapaneseVowels] Extract train features
+[JapaneseVowels] Extract train: channel 1/12
+[JapaneseVowels] Extract train: channel 10/12
+[JapaneseVowels] Extract train: channel 12/12
+[JapaneseVowels] Train features done: shape=(270, 3072), ms=715.14
+[JapaneseVowels] Extract test features
+[JapaneseVowels] Extract test: channel 1/12
+[JapaneseVowels] Extract test: channel 10/12
+[JapaneseVowels] Extract test: channel 12/12
+[JapaneseVowels] Test features done: shape=(370, 3072), ms=952.75
+[JapaneseVowels] Fit classifier=logreg_scaled, seed=42
+[JapaneseVowels] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9756756756756757, "classifier": "logreg_scaled", "classifier_fit_ms": 3247.3036828041077, "classifier_predict_ms": 78.94654321670532, "dataset": "JapaneseVowels", "encoder_test_ms": 952.7454991340637, "encoder_train_ms": 715.1387815475464, "end_to_end_ms": 4994.134506702423, "feature_dim": 3072, "n_classes": 9, "n_test": 370, "n_train": 270, "seed": 42, "suite": "uea"}
+[JapaneseVowels] logreg_scaled - Test Mean: 0.9757, Range: 0.0000, Accs: [0.9756756756756757]
+[uea:InsectWingbeatSubset] Start dataset
+[uea:InsectWingbeatSubset] Reading train/test data
+[InsectWingbeatSubset] Loaded data: train=1000, test=1000, classes=10, shape_train=(1000, 200, 512), shape_test=(1000, 200, 512)
+[InsectWingbeatSubset] Extract train features
+[InsectWingbeatSubset] Extract train: channel 1/200
+[InsectWingbeatSubset] Extract train: channel 10/200
+[InsectWingbeatSubset] Extract train: channel 20/200
+[InsectWingbeatSubset] Extract train: channel 30/200
+[InsectWingbeatSubset] Extract train: channel 40/200
+[InsectWingbeatSubset] Extract train: channel 50/200
+[InsectWingbeatSubset] Extract train: channel 60/200
+[InsectWingbeatSubset] Extract train: channel 70/200
+[InsectWingbeatSubset] Extract train: channel 80/200
+[InsectWingbeatSubset] Extract train: channel 90/200
+[InsectWingbeatSubset] Extract train: channel 100/200
+[InsectWingbeatSubset] Extract train: channel 110/200
+[InsectWingbeatSubset] Extract train: channel 120/200
+[InsectWingbeatSubset] Extract train: channel 130/200
+[InsectWingbeatSubset] Extract train: channel 140/200
+[InsectWingbeatSubset] Extract train: channel 150/200
+[InsectWingbeatSubset] Extract train: channel 160/200
+[InsectWingbeatSubset] Extract train: channel 170/200
+[InsectWingbeatSubset] Extract train: channel 180/200
+[InsectWingbeatSubset] Extract train: channel 190/200
+[InsectWingbeatSubset] Extract train: channel 200/200
+[InsectWingbeatSubset] Train features done: shape=(1000, 51200), ms=28236.86
+[InsectWingbeatSubset] Extract test features
+[InsectWingbeatSubset] Extract test: channel 1/200
+[InsectWingbeatSubset] Extract test: channel 10/200
+[InsectWingbeatSubset] Extract test: channel 20/200
+[InsectWingbeatSubset] Extract test: channel 30/200
+[InsectWingbeatSubset] Extract test: channel 40/200
+[InsectWingbeatSubset] Extract test: channel 50/200
+[InsectWingbeatSubset] Extract test: channel 60/200
+[InsectWingbeatSubset] Extract test: channel 70/200
+[InsectWingbeatSubset] Extract test: channel 80/200
+[InsectWingbeatSubset] Extract test: channel 90/200
+[InsectWingbeatSubset] Extract test: channel 100/200
+[InsectWingbeatSubset] Extract test: channel 110/200
+[InsectWingbeatSubset] Extract test: channel 120/200
+[InsectWingbeatSubset] Extract test: channel 130/200
+[InsectWingbeatSubset] Extract test: channel 140/200
+[InsectWingbeatSubset] Extract test: channel 150/200
+[InsectWingbeatSubset] Extract test: channel 160/200
+[InsectWingbeatSubset] Extract test: channel 170/200
+[InsectWingbeatSubset] Extract test: channel 180/200
+[InsectWingbeatSubset] Extract test: channel 190/200
+[InsectWingbeatSubset] Extract test: channel 200/200
+[InsectWingbeatSubset] Test features done: shape=(1000, 51200), ms=27688.78
+[InsectWingbeatSubset] Fit classifier=logreg_scaled, seed=42
+[InsectWingbeatSubset] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.618, "classifier": "logreg_scaled", "classifier_fit_ms": 12020.52137184143, "classifier_predict_ms": 799.5881695747375, "dataset": "InsectWingbeatSubset", "encoder_test_ms": 27688.781668186188, "encoder_train_ms": 28236.862908363342, "end_to_end_ms": 68745.7541179657, "feature_dim": 51200, "n_classes": 10, "n_test": 1000, "n_train": 1000, "seed": 42, "suite": "uea"}
+[InsectWingbeatSubset] logreg_scaled - Test Mean: 0.6180, Range: 0.0000, Accs: [0.618]
+[uea:AtrialFibrillation] Start dataset
+[uea:AtrialFibrillation] Reading train/test data
+[AtrialFibrillation] Loaded data: train=15, test=15, classes=3, shape_train=(15, 2, 512), shape_test=(15, 2, 512)
+[AtrialFibrillation] Extract train features
+[AtrialFibrillation] Extract train: channel 1/2
+[AtrialFibrillation] Extract train: channel 2/2
+[AtrialFibrillation] Train features done: shape=(15, 512), ms=65.54
+[AtrialFibrillation] Extract test features
+[AtrialFibrillation] Extract test: channel 1/2
+[AtrialFibrillation] Extract test: channel 2/2
+[AtrialFibrillation] Test features done: shape=(15, 512), ms=86.26
+[AtrialFibrillation] Fit classifier=logreg_scaled, seed=42
+[AtrialFibrillation] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.13333333333333333, "classifier": "logreg_scaled", "classifier_fit_ms": 119.72274160385132, "classifier_predict_ms": 0.8109045028686523, "dataset": "AtrialFibrillation", "encoder_test_ms": 86.25949621200562, "encoder_train_ms": 65.53542709350586, "end_to_end_ms": 272.32856941223145, "feature_dim": 512, "n_classes": 3, "n_test": 15, "n_train": 15, "seed": 42, "suite": "uea"}
+[AtrialFibrillation] logreg_scaled - Test Mean: 0.1333, Range: 0.0000, Accs: [0.13333333333333333]
+[uea:RacketSports] Start dataset
+[uea:RacketSports] Reading train/test data
+[RacketSports] Loaded data: train=151, test=152, classes=4, shape_train=(151, 6, 512), shape_test=(152, 6, 512)
+[RacketSports] Extract train features
+[RacketSports] Extract train: channel 1/6
+[RacketSports] Extract train: channel 6/6
+[RacketSports] Train features done: shape=(151, 1536), ms=319.32
+[RacketSports] Extract test features
+[RacketSports] Extract test: channel 1/6
+[RacketSports] Extract test: channel 6/6
+[RacketSports] Test features done: shape=(152, 1536), ms=318.09
+[RacketSports] Fit classifier=logreg_scaled, seed=42
+[RacketSports] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.9210526315789473, "classifier": "logreg_scaled", "classifier_fit_ms": 216.24239778518677, "classifier_predict_ms": 7.213810443878174, "dataset": "RacketSports", "encoder_test_ms": 318.0917501449585, "encoder_train_ms": 319.3157196044922, "end_to_end_ms": 860.8636779785156, "feature_dim": 1536, "n_classes": 4, "n_test": 152, "n_train": 151, "seed": 42, "suite": "uea"}
+[RacketSports] logreg_scaled - Test Mean: 0.9211, Range: 0.0000, Accs: [0.9210526315789473]
+[uea:StandWalkJump] Start dataset
+[uea:StandWalkJump] Reading train/test data
+[StandWalkJump] Loaded data: train=12, test=15, classes=3, shape_train=(12, 4, 512), shape_test=(15, 4, 512)
+[StandWalkJump] Extract train features
+[StandWalkJump] Extract train: channel 1/4
+[StandWalkJump] Extract train: channel 4/4
+[StandWalkJump] Train features done: shape=(12, 1024), ms=131.89
+[StandWalkJump] Extract test features
+[StandWalkJump] Extract test: channel 1/4
+[StandWalkJump] Extract test: channel 4/4
+[StandWalkJump] Test features done: shape=(15, 1024), ms=130.35
+[StandWalkJump] Fit classifier=logreg_scaled, seed=42
+[StandWalkJump] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.4, "classifier": "logreg_scaled", "classifier_fit_ms": 94.0735034942627, "classifier_predict_ms": 0.8393969535827637, "dataset": "StandWalkJump", "encoder_test_ms": 130.3494153022766, "encoder_train_ms": 131.89276838302612, "end_to_end_ms": 357.1550841331482, "feature_dim": 1024, "n_classes": 3, "n_test": 15, "n_train": 12, "seed": 42, "suite": "uea"}
+[StandWalkJump] logreg_scaled - Test Mean: 0.4000, Range: 0.0000, Accs: [0.4]
+[uea:NATOPS] Start dataset
+[uea:NATOPS] Reading train/test data
+[NATOPS] Loaded data: train=180, test=180, classes=6, shape_train=(180, 24, 512), shape_test=(180, 24, 512)
+[NATOPS] Extract train features
+[NATOPS] Extract train: channel 1/24
+[NATOPS] Extract train: channel 10/24
+[NATOPS] Extract train: channel 20/24
+[NATOPS] Extract train: channel 24/24
+[NATOPS] Train features done: shape=(180, 6144), ms=1246.74
+[NATOPS] Extract test features
+[NATOPS] Extract test: channel 1/24
+[NATOPS] Extract test: channel 10/24
+[NATOPS] Extract test: channel 20/24
+[NATOPS] Extract test: channel 24/24
+[NATOPS] Test features done: shape=(180, 6144), ms=1064.84
+[NATOPS] Fit classifier=logreg_scaled, seed=42
+[NATOPS] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.8666666666666667, "classifier": "logreg_scaled", "classifier_fit_ms": 4508.354869365692, "classifier_predict_ms": 102.90627479553223, "dataset": "NATOPS", "encoder_test_ms": 1064.835548877716, "encoder_train_ms": 1246.741394996643, "end_to_end_ms": 6922.8380880355835, "feature_dim": 6144, "n_classes": 6, "n_test": 180, "n_train": 180, "seed": 42, "suite": "uea"}
+[NATOPS] logreg_scaled - Test Mean: 0.8667, Range: 0.0000, Accs: [0.8666666666666667]
+[uea:EthanolConcentration] Start dataset
+[uea:EthanolConcentration] Reading train/test data
+[EthanolConcentration] Loaded data: train=261, test=263, classes=4, shape_train=(261, 3, 512), shape_test=(263, 3, 512)
+[EthanolConcentration] Extract train features
+[EthanolConcentration] Extract train: channel 1/3
+[EthanolConcentration] Extract train: channel 3/3
+[EthanolConcentration] Train features done: shape=(261, 768), ms=172.41
+[EthanolConcentration] Extract test features
+[EthanolConcentration] Extract test: channel 1/3
+[EthanolConcentration] Extract test: channel 3/3
+[EthanolConcentration] Test features done: shape=(263, 768), ms=194.96
+[EthanolConcentration] Fit classifier=logreg_scaled, seed=42
+[EthanolConcentration] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.4220532319391635, "classifier": "logreg_scaled", "classifier_fit_ms": 886.1810336112976, "classifier_predict_ms": 4.263183116912842, "dataset": "EthanolConcentration", "encoder_test_ms": 194.96480131149292, "encoder_train_ms": 172.40559720993042, "end_to_end_ms": 1257.8146152496338, "feature_dim": 768, "n_classes": 4, "n_test": 263, "n_train": 261, "seed": 42, "suite": "uea"}
+[EthanolConcentration] logreg_scaled - Test Mean: 0.4221, Range: 0.0000, Accs: [0.4220532319391635]
+[uea:PhonemeSpectra] Start dataset
+[uea:PhonemeSpectra] Reading train/test data
+[PhonemeSpectra] Loaded data: train=3315, test=3353, classes=39, shape_train=(3315, 11, 512), shape_test=(3353, 11, 512)
+[PhonemeSpectra] Extract train features
+[PhonemeSpectra] Extract train: channel 1/11
+[PhonemeSpectra] Extract train: channel 10/11
+[PhonemeSpectra] Extract train: channel 11/11
+[PhonemeSpectra] Train features done: shape=(3315, 2816), ms=4700.65
+[PhonemeSpectra] Extract test features
+[PhonemeSpectra] Extract test: channel 1/11
+[PhonemeSpectra] Extract test: channel 10/11
+[PhonemeSpectra] Extract test: channel 11/11
+[PhonemeSpectra] Test features done: shape=(3353, 2816), ms=4547.90
+[PhonemeSpectra] Fit classifier=logreg_scaled, seed=42
+[PhonemeSpectra] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 0.3012227855651655, "classifier": "logreg_scaled", "classifier_fit_ms": 222095.08288049698, "classifier_predict_ms": 267.96155977249146, "dataset": "PhonemeSpectra", "encoder_test_ms": 4547.896905422211, "encoder_train_ms": 4700.653498649597, "end_to_end_ms": 231611.59484434128, "feature_dim": 2816, "n_classes": 39, "n_test": 3353, "n_train": 3315, "seed": 42, "suite": "uea"}
+[PhonemeSpectra] logreg_scaled - Test Mean: 0.3012, Range: 0.0000, Accs: [0.3012227855651655]
+[uea:Epilepsy] Start dataset
+[uea:Epilepsy] Reading train/test data
+[Epilepsy] Loaded data: train=137, test=138, classes=4, shape_train=(137, 3, 512), shape_test=(138, 3, 512)
+[Epilepsy] Extract train features
+[Epilepsy] Extract train: channel 1/3
+[Epilepsy] Extract train: channel 3/3
+[Epilepsy] Train features done: shape=(137, 768), ms=176.89
+[Epilepsy] Extract test features
+[Epilepsy] Extract test: channel 1/3
+[Epilepsy] Extract test: channel 3/3
+[Epilepsy] Test features done: shape=(138, 768), ms=150.70
+[Epilepsy] Fit classifier=logreg_scaled, seed=42
+[Epilepsy] Predict classifier=logreg_scaled, seed=42
+[MetricsJSON]{"acc": 1.0, "classifier": "logreg_scaled", "classifier_fit_ms": 113.34222793579102, "classifier_predict_ms": 1.855158805847168, "dataset": "Epilepsy", "encoder_test_ms": 150.70112323760986, "encoder_train_ms": 176.8857398033142, "end_to_end_ms": 442.78424978256226, "feature_dim": 768, "n_classes": 4, "n_test": 138, "n_train": 137, "seed": 42, "suite": "uea"}
+[Epilepsy] logreg_scaled - Test Mean: 1.0000, Range: 0.0000, Accs: [1.0]
+[Overall] logreg_scaled: per-seed dataset means=[0.713032], mean=0.7130, range=0.0000

@@ -12,6 +12,8 @@ import torch
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.neighbors import KNeighborsClassifier, NearestCentroid
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 from sklearn.svm import LinearSVC, SVC
 from torch.utils.data import DataLoader, TensorDataset
 
@@ -93,6 +95,8 @@ def _log_progress(logger, msg: str) -> None:
 def _build_classifier(classifier: str, seed: int, rf_n_estimators: int = 100):
     if classifier == "logreg":
         return LogisticRegression(penalty="l2", random_state=seed, max_iter=2000)
+    if classifier == "logreg_scaled":
+        return make_pipeline(StandardScaler(), LogisticRegression(max_iter=500))
     if classifier == "rf":
         return RandomForestClassifier(n_estimators=rf_n_estimators, random_state=seed, n_jobs=-1)
     if classifier == "svm":
@@ -415,7 +419,7 @@ def main() -> None:
     parser.add_argument(
         "--classifier",
         type=str,
-        choices=["logreg", "rf", "svm", "svm2", "knn", "nc", "all"],
+        choices=["logreg", "logreg_scaled", "rf", "svm", "svm2", "knn", "nc", "all"],
         default="logreg",
         help="Downstream classifier to evaluate on frozen MantisV2 features.",
     )
@@ -487,7 +491,11 @@ def main() -> None:
         seeds = [int(args.seed)]
     set_global_seed(seeds[0])
 
-    classifier_keys = ["logreg", "rf", "svm", "svm2", "knn", "nc"] if args.classifier == "all" else [args.classifier]
+    classifier_keys = (
+        ["logreg", "logreg_scaled", "rf", "svm", "svm2", "knn", "nc"]
+        if args.classifier == "all"
+        else [args.classifier]
+    )
 
     print(f"Logger name: {args.outputPath}")
     print(f"MantisV2 model: {args.modelPath}")
